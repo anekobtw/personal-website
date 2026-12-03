@@ -28,8 +28,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <Navigation />
           </header>
           <main id="main" className="flex flex-1 px-6 sm:px-12 lg:px-20">{children}</main>
-          <footer className="flex flex-wrap items-center justify-between gap-5 px-6 py-6 text-[10px] text-muted sm:px-12 lg:px-20">
-            <p>© {site.name}</p>
+          <footer className="flex flex-wrap justify-end gap-5 px-6 py-6 text-[10px] text-muted sm:px-12 lg:px-20">
             <a href="https://wall.alphacoders.com/big.php?i=956256" className="transition-colors hover:text-foreground">Artwork by あすてろid ↗</a>
           </footer>
         </div>

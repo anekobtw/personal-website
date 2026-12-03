@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { site } from "@/site";
 
-export const metadata: Metadata = { title: `About · ${site.handle}` };
+export const metadata: Metadata = { title: `Experience · ${site.handle}` };
 
 export default function About() {
   return (
@@ -23,22 +23,11 @@ export default function About() {
             id="about-title"
             className="text-4xl leading-tight tracking-[-0.06em] sm:text-6xl"
           >
-            About me<span className="text-accent">.</span>
+            Experience<span className="text-accent">.</span>
           </h1>
-        </div>
-        <div className="mt-8 max-w-md space-y-5 text-sm leading-8 text-muted">
-          <p>
-            I’m Elmar Sabitov, a developer at the University of South Florida
-            and a Computer Science student.
-          </p>
-          <p>
-            Online, I go by{" "}
-            <span className="text-foreground">{site.handle}</span>.
-          </p>
         </div>
       </div>
       <div>
-        <h2 className="mb-7 text-lg">Experience</h2>
         <ul className="divide-y divide-foreground/10">
           {site.experience.map((position) => (
             <li key={`${position.company}-${position.role}-${position.dates}`} className="flex gap-5 py-6 first:pt-0">
