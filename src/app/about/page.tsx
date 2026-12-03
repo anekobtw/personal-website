@@ -30,10 +30,11 @@ export default function About() {
       <div>
         <ul className="divide-y divide-foreground/10">
           {site.experience.map((position) => (
-            <li key={`${position.company}-${position.role}-${position.dates}`} className="flex gap-5 py-6 first:pt-0">
-              <div
-                className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-foreground/10 bg-foreground/5 sm:h-20 sm:w-20"
-              >
+            <li
+              key={`${position.company}-${position.role}-${position.dates}`}
+              className="flex gap-5 py-6 first:pt-0"
+            >
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-foreground/10 bg-foreground/5 sm:h-20 sm:w-20">
                 {position.logo && (
                   <Image
                     src={position.logo}
@@ -50,7 +51,8 @@ export default function About() {
                   <h3 className="text-sm leading-6">{position.role}</h3>
                   {position.dates && (
                     <p className="ml-auto text-right text-[10px] leading-5 text-accent">
-                      {position.dates}{position.duration && ` (${position.duration})`}
+                      {position.dates}
+                      {position.duration && ` (${position.duration})`}
                     </p>
                   )}
                 </div>
@@ -60,9 +62,17 @@ export default function About() {
                 >
                   {position.company} ↗
                 </a>
-                {(position.employmentType || position.location || position.locationType) && (
+                {(position.employmentType ||
+                  position.location ||
+                  position.locationType) && (
                   <p className="mt-1 text-xs leading-6 text-muted">
-                    {[position.employmentType, position.location, position.locationType].filter(Boolean).join(" · ")}
+                    {[
+                      position.employmentType,
+                      position.location,
+                      position.locationType,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
                   </p>
                 )}
                 {position.description && (
