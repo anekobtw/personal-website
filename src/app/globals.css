@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #171719;
+  --color-foreground: #e7e6eb;
+  --color-muted: #aaa7b2;
+  --color-accent: #c5b9d9;
+  --color-card: #202023;
+  --color-soft: #2b2a30;
+  --font-sans: "JetBrains Mono Variable", monospace;
+  --font-mono: "JetBrains Mono Variable", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+.editor-cursor {
+  animation: editor-cursor-blink 1s step-end infinite;
+}
+
+@keyframes editor-cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editor-cursor {
+    animation: none;
+  }
+}

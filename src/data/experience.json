@@ -1,0 +1,50 @@
+[
+  {
+    "company": "University of South Florida",
+    "role": "AVC Student Developer",
+    "dates": "Nov 2026 - Present",
+    "duration": "2 mos",
+    "employmentType": "Part-time",
+    "location": "Tampa, Florida, United States",
+    "locationType": "On-site",
+    "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQHwsMY_NU98iw/company-logo_100_100/company-logo_100_100/0/1686165874965/usouthflorida_logo?e=1798070400&v=beta&t=2E0daYq8IVVIHbXhqgfBp421mipbbegaCQGNwQUFj9k",
+    "href": "https://www.linkedin.com/school/166671/",
+    "description": ""
+  },
+  {
+    "company": "IEEE Computer Society Student Branch Chapter at USF",
+    "role": "Webmaster",
+    "dates": "Apr 2026 - Present",
+    "duration": "9 mos",
+    "employmentType": "",
+    "location": "Tampa, Florida, United States",
+    "locationType": "",
+    "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQEoIdipVoh4ng/company-logo_100_100/company-logo_100_100/0/1680464020763/ieee_cs_at_usf_logo?e=1798070400&v=beta&t=oA5d7wd7iAfKU5B_BpjB0mBScSQivyh64SKTTaii2_k",
+    "href": "https://www.linkedin.com/company/93655998/",
+    "description": "- Rebuilt and redesigned key pages of the IEEE website while optimizing frontend performance, reducing page load time from 5.4s to 0.7s and bundle size by 80%; currently serves 16,000+ monthly unique visitors across the entire student organization network.\n- Led development and design for the largest TechX conference, building a website that attracted 5,000+ monthly visitors, and developing TechX Handshake, an in-person networking game, supporting 400+ concurrent participants during the conference."
+  },
+  {
+    "company": "USF Bellini College of Artificial Intelligence, Cybersecurity and Computing",
+    "role": "Undergraduate Research Assistant",
+    "dates": "Sep 2026 - Present",
+    "duration": "4 mos",
+    "employmentType": "",
+    "location": "Tampa, Florida, United States",
+    "locationType": "",
+    "logo": "https://media.licdn.com/dms/image/v2/D4E0BAQFbH_MToiFwFQ/company-logo_100_100/B4EZchgTcSG4AU-/0/1748613807181/usfbellini_logo?e=1798070400&v=beta&t=EZimnJ91NbsPVGx5cG5WhjP2kNtUMfcSXNERe-JOBJ0",
+    "href": "https://www.linkedin.com/company/22327497/",
+    "description": "- Conducting human-computer interaction research on assistive technologies for individuals with Parkinson’s disease, interviewing participants to understand their needs and contributing to the development of a hardware system that detects tremors at EnCoDe lab."
+  },
+  {
+    "company": "AFB Bank OJSC",
+    "role": "Software Engineer Intern",
+    "dates": "May 2026 - Aug 2026",
+    "duration": "4 mos",
+    "employmentType": "Internship",
+    "location": "Baku, Baku Ekonomic Zone, Azerbaijan",
+    "locationType": "On-site",
+    "logo": "https://media.licdn.com/dms/image/v2/C4E0BAQGFwjoiLgYVTg/company-logo_100_100/company-logo_100_100/0/1663138554265/afbbank_logo?e=1798070400&v=beta&t=4kVIADZKcJqVd4lyOd0EssV3Z4btg-7PQ-aV6zNmniQ",
+    "href": "https://www.linkedin.com/company/1088609/",
+    "description": "- Architected and maintained high-throughput Click-to-Pay microservices using Java and Spring Boot; strengthened API security across 15+ REST endpoints by resolving payload validation flaws and enforcing stricter request validation standards.\n- Redesigned data processing architecture for the core QR Code engine to optimize memory efficiency, cutting object allocations by 35%, reducing peak heap usage by 28%, and driving p99 latency down from 105ms to 65ms in production workloads."
+  }
+]

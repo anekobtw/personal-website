@@ -46,3 +46,7 @@ next-env.d.ts
 .eslintcache
 .turbo
 .swc
+
+# Local LinkedIn browser session (contains authentication cookies)
+/.linkedin-browser/
+/src/data/experience.json.tmp
